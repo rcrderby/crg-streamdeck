@@ -1,5 +1,8 @@
 # Stream Deck Control for CRG
 
+> [!WARNING]
+> The [CRG Stream Deck Plugin](https://github.com/rcrderby/crg-streamdeck-plugin "CRG Stream Deck Plugin") repository supersedes this repository.
+
 ## Status
 
 [![Super-Linter](https://github.com/rcrderby/crg-streamdeck/actions/workflows/lint-files.yml/badge.svg)](https://github.com/marketplace/actions/super-linter)
